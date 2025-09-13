@@ -1,4 +1,7 @@
- I recently started working with Azure and Terraform, and one thing that really stood out to me is **Virtual Machine Scale Sets (VMSS)**.  Here’s a quick run-down based on what I learned by doing.
+---
+Author - ASHISH RAI 
+---
+I recently started working with Azure and Terraform, and one thing that really stood out to me is **Virtual Machine Scale Sets (VMSS)**.  Here’s a quick run-down based on what I learned by doing.
 
 spoiler alert: the most fascinating part knowing vmss for me was VMSS uses a ***single load balancer*** with one public IP. All the VMs get added to the load balancer’s backend pool automatically. 
 
